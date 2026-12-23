@@ -11,8 +11,8 @@
 const buoni = [
   {
     nominale: 2000,
-    sottoscritto: "22 Dicembre 2026",
-    scadenza: "22 Dicembre 2038"
+    sottoscritto: "23 Dicembre 2026",
+    scadenza: "23 Dicembre 2038"
   },
   {
     nominale: 500,
